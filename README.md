@@ -63,7 +63,7 @@ pnpm build:apk
 
 Builds an installable Android APK with [EAS Build](https://docs.expo.dev/build/introduction/).
 
-On every push to `main` (including merged PRs), the GitHub Actions workflow in `.github/workflows/release-apk.yml` builds an APK with EAS and publishes it as the latest GitHub Release. The newest APK is always at:
+On every push to `main` (including merged PRs), the GitHub Actions workflow in `.github/workflows/release-apk.yml` builds an APK on the GitHub runner (`eas build --local`, so it doesn't use the EAS build quota) and publishes it as the latest GitHub Release. The newest APK is always at:
 
 https://github.com/paopapaopao/rn-expo/releases/latest/download/rn-expo.apk
 
